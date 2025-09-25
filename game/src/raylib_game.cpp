@@ -15,7 +15,7 @@
 #include "raylib.h"
 #include <cmath>
 #define BACKGROUNDCOLOR \
-    (Color) { 143, 134, 120 }
+    (Color){143, 134, 120}
 // #define CARCOLOR (Color) RED
 #define ROTATIONSPEED 150
 using namespace std;
@@ -24,6 +24,7 @@ int main()
 {
     const int width = 1600;
     const int height = 900;
+    // hghfghfhghj
     InitWindow(width, height, "Araba Park Etme");
     // InitAudioDevice();
     //  SetTargetFPS(60); yavaslatiyor 22.30
